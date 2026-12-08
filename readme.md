@@ -10,5 +10,5 @@ A responsive personal portfolio built with semantic HTML5 and CSS3 for **HackThe
 - **Contact:** Direct email, GitHub, and LinkedIn links.
 
 ## Live Demo
-Once GitHub Pages is enabled:
+
 `https://sammieansong092-lgtm/portfolio/`
