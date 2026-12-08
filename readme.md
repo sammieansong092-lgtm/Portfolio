@@ -9,6 +9,5 @@ A responsive personal portfolio built with semantic HTML5 and CSS3 for **HackThe
 - **Projects:** Highlighted web, Linux virtualization, and AI log analysis projects.
 - **Contact:** Direct email, GitHub, and LinkedIn links.
 
-## Live Demo
 
-`https://sammieansong092-lgtm/portfolio/`
+[View Live Portfolio](https://sammieansong092-lgtm.github.io/Portfolio/)
